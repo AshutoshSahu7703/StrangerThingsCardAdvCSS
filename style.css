@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #000000;
+    font-family: monospace;
+}
+@property  --degree{
+    syntax:"<angle>";
+    initial-value: 0deg;
+    inherits: false;
+}
+@keyframes animation {
+    from{
+        --degree: 0deg;
+    }
+    to{
+        --degree: 360deg;
+    }
+    
+}
+.box{
+    width: 300px;
+    box-shadow: 0 0 0px rgb(255, 0, 0);
+    border-radius: 25px;
+    padding: 15px 25px;
+    gap: 10px;
+    background: linear-gradient(black) padding-box,
+                conic-gradient(from var(--degree) ,black,rgb(255, 0, 0),black) border-box;
+    border: 0px solid rgba(255, 255, 255, 0);
+    animation: animation 3s infinite;
+    animation-timing-function: linear;
+    animation-play-state: paused;
+    transition: all 0.5s linear;
+    color: white;
+    text-shadow: 0 0 0px rgb(255, 0, 0);
+}
+.box:hover{
+    animation-play-state: running;
+    border-width: 5px;
+    box-shadow: 0 0 50px rgb(255, 0, 0);
+    color: rgb(185, 30, 30);
+    text-shadow: 0 0 2px rgb(255, 255, 255);
+}
+.box h1{
+  font-weight: 50;
+}
+.box h2{
+  font-weight: 25;
+  font-size: 21px;
+}
+img{
+    height: 300px;
+    width: 100%;
+    object-fit: cover;
+}
